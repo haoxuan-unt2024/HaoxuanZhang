@@ -1,4 +1,4 @@
-# Deploys the static homepage (index.html + images/) to GitHub Pages.
+# Deploys the static homepage (index.html + images/ + files/) to GitHub Pages.
 # No Jekyll or Ruby build is needed any more.
 name: Deploy homepage to Pages
 
@@ -31,6 +31,7 @@ jobs:
           mkdir -p _site
           cp index.html _site/
           cp -r images _site/
+          cp -r files _site/
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
